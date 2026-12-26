@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<defs><linearGradient id="g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DDF3FF"/><stop offset="1" stop-color="#F3FBFF"/></linearGradient></defs>
+<rect width="200" height="200" rx="34" fill="url(#g6)"/>
+
+<path d="M46 104 A28 28 0 0 1 56 50 A36 36 0 0 1 126 40 A28 28 0 0 1 150 104 Z" fill="#9FB6D6" stroke="#7E97BC" stroke-width="3"/>
+<circle cx="84" cy="74" r="5" fill="#3B2A2A"/><circle cx="116" cy="74" r="5" fill="#3B2A2A"/><circle cx="85.8" cy="72.2" r="1.75" fill="#fff"/><circle cx="117.8" cy="72.2" r="1.75" fill="#fff"/><ellipse cx="72" cy="86" rx="7" ry="4" fill="#FF9AA8" opacity=".75"/><ellipse cx="128" cy="86" rx="7" ry="4" fill="#FF9AA8" opacity=".75"/><path d="M92.0 84 Q100 95.2 108.0 84" stroke="#7A3B3B" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+<g fill="#4FA3E8">
+<path d="M60 118 C60 118 52 130 52 136 A8 8 0 0 0 68 136 C68 130 60 118 60 118 Z"/>
+<path d="M100 124 C100 124 92 136 92 142 A8 8 0 0 0 108 142 C108 136 100 124 100 124 Z"/>
+<path d="M140 118 C140 118 132 130 132 136 A8 8 0 0 0 148 136 C148 130 140 118 140 118 Z"/>
+<path d="M80 150 C80 150 72 162 72 168 A8 8 0 0 0 88 168 C88 162 80 150 80 150 Z"/>
+<path d="M120 150 C120 150 112 162 112 168 A8 8 0 0 0 128 168 C128 162 120 150 120 150 Z"/>
+</g>
+
+</svg>

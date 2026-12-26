@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<defs><linearGradient id="g9" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DDF3FF"/><stop offset="1" stop-color="#F3FBFF"/></linearGradient></defs>
+<rect width="200" height="200" rx="34" fill="url(#g9)"/>
+
+<circle cx="36" cy="44" r="2.5" fill="#FFF3B0"/><circle cx="166" cy="40" r="3" fill="#FFF3B0"/>
+<circle cx="30" cy="150" r="3" fill="#FFF3B0"/><circle cx="170" cy="146" r="2.5" fill="#FFF3B0"/>
+<path d="M100 24 L120 72 L172 76 L132 110 L145 162 L100 134 L55 162 L68 110 L28 76 L80 72 Z" fill="#FFD84D" stroke="#F2B632" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="88" cy="96" r="5" fill="#3B2A2A"/><circle cx="112" cy="96" r="5" fill="#3B2A2A"/><circle cx="89.8" cy="94.2" r="1.75" fill="#fff"/><circle cx="113.8" cy="94.2" r="1.75" fill="#fff"/><ellipse cx="76" cy="108" rx="7" ry="4" fill="#FFB08A" opacity=".75"/><ellipse cx="124" cy="108" rx="7" ry="4" fill="#FFB08A" opacity=".75"/><path d="M92.0 106 Q100 117.2 108.0 106" stroke="#7A3B3B" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+</svg>

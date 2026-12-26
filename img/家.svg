@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<defs><linearGradient id="g52" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9DC"/><stop offset="1" stop-color="#FFF6F0"/></linearGradient></defs>
+<rect width="200" height="200" rx="34" fill="url(#g52)"/>
+
+<path d="M24 100 L100 34 L176 100 Z" fill="#F28C6B" stroke="#C9664A" stroke-width="3" stroke-linejoin="round"/>
+<rect x="44" y="98" width="112" height="80" fill="#FFF4DC" stroke="#D9B98A" stroke-width="3"/>
+<rect x="84" y="124" width="32" height="54" rx="4" fill="#C98A4B" stroke="#9A6230" stroke-width="3"/>
+<circle cx="110" cy="152" r="3" fill="#FFD166"/>
+<rect x="56" y="116" width="22" height="22" rx="3" fill="#BFE6FA" stroke="#9A6230" stroke-width="2.5"/>
+<rect x="122" y="116" width="22" height="22" rx="3" fill="#BFE6FA" stroke="#9A6230" stroke-width="2.5"/>
+<rect x="132" y="50" width="14" height="30" fill="#C9664A"/>
+<path d="M146 40 q-6 -10 2 -18" stroke="#D8D8D8" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M100 70 l5 10 11 1 -8 8 2 11 -10 -6 -10 6 2 -11 -8 -8 11 -1z" fill="#FFD166"/>
+
+</svg>

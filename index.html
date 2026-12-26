@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#7ED9C0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="汉字花园">
+<title>汉字小花园</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <button class="iconbtn hidden" id="btnBack" aria-label="回到花园">‹</button>
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">✿</span>
+      <h1 id="pageTitle">汉字小花园</h1>
+    </div>
+    <div class="star-pill" id="starPill" aria-live="polite">⭐ 0 / 60</div>
+  </header>
+
+  <main id="homeView" class="view">
+    <section class="hero card">
+      <div class="hero-text">
+        <p class="hero-kicker">每天认识几个字</p>
+        <p class="hero-title">已学会 <strong id="learnedCount">0</strong> / 60 字</p>
+        <div class="progress"><span id="progressBar"></span></div>
+      </div>
+      <button class="btn btn-coral" id="btnContinue">开始学</button>
+    </section>
+
+    <section class="themes" id="themeRow" aria-label="主题"></section>
+
+    <section class="grid-wrap">
+      <div class="grid-head">
+        <h2 id="gridTitle">全部汉字</h2>
+        <span class="hint-text">点一个字，开始认和写</span>
+      </div>
+      <div class="char-grid" id="charGrid"></div>
+    </section>
+  </main>
+
+  <main id="learnView" class="view hidden">
+    <div class="learn-theme" id="learnTheme"></div>
+
+    <section class="card char-card">
+      <div class="pic-wrap">
+        <img id="charPic" alt="" width="168" height="168">
+      </div>
+      <div class="char-meta">
+        <div class="pinyin" id="charPinyin">rì</div>
+        <div class="big-char" id="charBig">日</div>
+        <div class="word" id="charWord">太阳</div>
+      </div>
+      <p class="sentence" id="charSentence"></p>
+      <div class="audio-row">
+        <button class="btn btn-sky" id="btnRead">🔊 读一读</button>
+        <button class="btn btn-mint" id="btnSent">🎵 听造句</button>
+      </div>
+    </section>
+
+    <section class="card write-card">
+      <div class="write-head">
+        <h2>跟着写一写</h2>
+        <div class="stroke-pill" id="strokePill">第 1 笔</div>
+      </div>
+      <div class="pad-shell">
+        <div class="tianzige" aria-hidden="true"></div>
+        <div id="writer" class="writer"></div>
+        <div class="celebrate hidden" id="celebrate" aria-live="polite">
+          <div class="confetti" id="confetti"></div>
+          <div class="celebrate-msg">
+            <div class="celebrate-stars">⭐⭐⭐</div>
+            <div>写得真棒！</div>
+          </div>
+        </div>
+      </div>
+      <div class="tool-row">
+        <button class="btn btn-soft" id="btnAnim">看笔顺</button>
+        <button class="btn btn-coral" id="btnQuiz">跟着写</button>
+        <button class="btn btn-soft" id="btnOutline" aria-pressed="true">描红提示</button>
+        <button class="btn btn-soft" id="btnReset">重写</button>
+      </div>
+      <p class="write-tip" id="writeTip">用手指在格子里，一笔一笔跟着写。</p>
+    </section>
+
+    <nav class="pager">
+      <button class="btn btn-soft" id="btnPrev">上一个</button>
+      <span class="pager-pos" id="pagerPos">1 / 60</span>
+      <button class="btn btn-mint" id="btnNext">下一个</button>
+    </nav>
+  </main>
+</div>
+
+<script src="vendor/hanzi-writer.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

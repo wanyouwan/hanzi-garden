@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<defs><linearGradient id="g35" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E1F7EC"/><stop offset="1" stop-color="#F4FCF8"/></linearGradient></defs>
+<rect width="200" height="200" rx="34" fill="url(#g35)"/>
+
+<path d="M62 40 C44 40 36 58 40 80 C44 104 52 120 56 146 C58 162 66 172 74 168 C82 164 82 140 88 128 C92 120 108 120 112 128 C118 140 118 164 126 168 C134 172 142 162 144 146 C148 120 156 104 160 80 C164 58 156 40 138 40 C124 40 116 48 100 48 C84 48 76 40 62 40 Z" fill="#FFFFFF" stroke="#B9C6D6" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M58 60 C54 70 56 80 58 88" stroke="#E6F2FF" stroke-width="6" fill="none" stroke-linecap="round"/>
+<circle cx="84" cy="80" r="5" fill="#3B2A2A"/><circle cx="116" cy="80" r="5" fill="#3B2A2A"/><circle cx="85.8" cy="78.2" r="1.75" fill="#fff"/><circle cx="117.8" cy="78.2" r="1.75" fill="#fff"/><ellipse cx="72" cy="92" rx="7" ry="4" fill="#FF9AA8" opacity=".75"/><ellipse cx="128" cy="92" rx="7" ry="4" fill="#FF9AA8" opacity=".75"/><path d="M93.0 90 Q100 99.8 107.0 90" stroke="#7A3B3B" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+<path d="M150 34 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#7FD3F0"/>
+
+</svg>
